@@ -227,7 +227,8 @@ prepare_controls <- function(df_sample, d, controls) {
 #' @param vce Variance estimator
 #' @param cluster_var Cluster variable name
 #' @param controls Control variable names
-#' @return Named list with att, se, tstat, pvalue, ci_lower, ci_upper, N, df_resid
+#' @return To get just the estimate I use att. The other names in the list are
+#'   se, tstat, pvalue, ci_lower, ci_upper, N and df_resid.
 #' @keywords internal
 estimate_att <- function(df, d, vce = NULL, cluster_var = NULL, controls = NULL,
                          nboot = 999, nperm = 999, vce_inner = "hc3") {
@@ -259,7 +260,9 @@ estimate_att <- function(df, d, vce = NULL, cluster_var = NULL, controls = NULL,
 #' @param vce Variance estimator
 #' @param cluster_var Cluster variable name
 #' @param controls Control variable names
-#' @return Data frame with: tindex, att, se, tstat, pvalue, ci_lower, ci_upper, N
+#' @return To see which period an estimate refers to look at tindex. The other
+#'   columns of the data frame are att, se, tstat, pvalue, ci_lower, ci_upper
+#'   and N.
 #' @keywords internal
 estimate_period_effects <- function(df, d, tindex, post_periods,
                                     vce = NULL, cluster_var = NULL,

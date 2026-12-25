@@ -12,9 +12,10 @@
 #'
 #' @param attgt Data frame with columns g, t, r, att, ngt (one row per cell).
 #' @param rolling "demean" or "detrend" (controls the anchor periods).
-#' @return Data frame with columns effect, ryear, watt, n_cells, n_units.
-#'   Rows: Pre_avg, Post_avg, then one row per relative period r (sorted).
-#'   SE / t / p / CI columns are added later by the inference layer (Phase 2).
+#' @return In the data frame we first see Pre_avg and Post_avg. Then we have one
+#'   row per relative date r in order. At this point we have effect, ryear,
+#'   watt, n_cells and n_units. We add the SE, t, p and CI columns when we do
+#'   inference in Phase 2.
 #' @keywords internal
 .aggregate_large <- function(attgt, rolling) {
   anchor_r <- if (rolling == "demean") -1L else c(-2L, -1L)

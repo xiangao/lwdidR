@@ -2,9 +2,9 @@
 
 #' Print an lwdid object
 #'
-#' Displays a compact summary of estimation results including the design type,
-#' transformation method, VCE, overall ATT, SE, t-statistic, and p-value.
-#' For staggered designs also prints cohort-specific effects.
+#' We print the design, the transformation and the VCE we used. For the overall
+#' ATT we also print the SE, t-statistic and p-value. If we have several
+#' adoption dates we get the effects for each cohort too.
 #'
 #' @param x An object of class `"lwdid"` as returned by `lwdid()`.
 #' @param ... Currently ignored.

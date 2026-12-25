@@ -33,7 +33,9 @@ estimate_period_effects(
 \item{controls}{Control variable names}
 }
 \value{
-Data frame with: tindex, att, se, tstat, pvalue, ci_lower, ci_upper, N
+To see which period an estimate refers to look at tindex. The other
+columns of the data frame are att, se, tstat, pvalue, ci_lower, ci_upper
+and N.
 }
 \description{
 Estimate period-specific ATTs (uses ydot)

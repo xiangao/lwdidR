@@ -27,7 +27,8 @@ estimate_att(
 \item{controls}{Control variable names}
 }
 \value{
-Named list with att, se, tstat, pvalue, ci_lower, ci_upper, N, df_resid
+To get just the estimate I use att. The other names in the list are
+se, tstat, pvalue, ci_lower, ci_upper, N and df_resid.
 }
 \description{
 Estimate ATT via OLS on firstpost cross-section (uses ydot_postavg)

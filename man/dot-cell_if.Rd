@@ -12,8 +12,8 @@
 \item{method}{"ra", "ipw", or "ipwra".}
 }
 \value{
-Numeric vector of length = #used rows of the cell (the IF on the
-estimation sample).
+How many entries do we get in the numeric vector? We have one
+influence value for each row we used to estimate the cell effect.
 }
 \description{
 Per-cell influence function for the ATT(g,t) coefficient

@@ -26,9 +26,9 @@ Monte Carlo simulation study. The methods are:
 | `"wildboot"` | Wild cluster bootstrap (Rademacher weights) |
 | `"permutation"` | Permutation / randomisation inference |
 
-The wild bootstrap and permutation tests are **distribution-free** alternatives
-that are expected to maintain correct size at small N even when errors are
-non-normal, at the cost of additional computation.
+With few units and nonnormal errors I would also try the wild bootstrap and the permutation
+test. We would expect these **distribution-free** alternatives to do well on size for small
+N. They take longer to compute.
 
 ## Data-Generating Process
 

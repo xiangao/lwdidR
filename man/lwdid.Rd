@@ -136,11 +136,11 @@ An object of class \code{"lwdid"}, a list containing:
 }
 }
 \description{
-Main entry point implementing the Lee & Wooldridge (2026) panel
-difference-in-differences estimator. Supports both common-timing and
-staggered adoption designs. Each unit's outcome is residualised using
-only its own pre-treatment observations before running a pooled
-cross-sectional OLS.
+Suppose we want to take out a trend for one person. We use only that person’s
+observations before treatment. We then pool the residualized observations and
+run a cross-sectional OLS regression. This is where we call the panel DiD
+estimator of Lee & Wooldridge (2026) for either a single adoption date or
+staggered adoption.
 }
 \examples{
 # Load bundled Castle Doctrine dataset

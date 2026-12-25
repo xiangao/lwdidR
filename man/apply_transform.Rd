@@ -27,6 +27,7 @@ apply_transform(df, y, ivar, tindex, post, rolling, tpost1, season_var = NULL)
 Data frame with added columns: ydot, ydot_postavg, firstpost
 }
 \description{
-Computes ydot (residualised outcome), ydot_postavg (post-treatment average
-of ydot per unit), and marks the firstpost cross-section.
+Say we have three dates after treatment. For each person we average the three
+residuals in ydot and put the result in ydot_postavg. We calculate ydot here
+and mark the first of the three dates for the firstpost cross section.
 }

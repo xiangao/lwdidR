@@ -64,8 +64,8 @@ estimates, with bootstrap standard errors agreeing to within Monte-Carlo error
 
 ## Doubly-robust IPWRA (detrend)
 
-This mirrors the recommended specification when parallel trends may be violated:
-unit-specific **detrending** with the **doubly-robust** estimator.
+What if we doubt parallel trends? Following the recommendation we fit a separate trend for
+each unit and use the doubly robust estimator.
 
 ```{r ipwra}
 dr <- lwdid(walmart, "log_wholesale_emp", "cid", "year", gvar = "first_year",
@@ -80,9 +80,9 @@ print(dr)
 plot(dr)
 ```
 
-The bars are **simultaneous** (sup-t) confidence bands across event times; the
-pre-treatment periods provide an informal parallel-trends check (with the
-detrending normalisation anchoring r = −1 and r = −2 to zero).
+Look at the bars before treatment. We have **simultaneous** sup-t bands over event time. We
+can use these for an informal check of parallel trends. Remember that when we took out the
+trend we set the coefficients at r = −1 and r = −2 to zero.
 
 ## Options
 
