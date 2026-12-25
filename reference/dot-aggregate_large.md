@@ -20,6 +20,7 @@ Aggregate ATT(g,t) cells to WATT(r) + Pre/Post averages
 
 ## Value
 
-Data frame with columns effect, ryear, watt, n_cells, n_units. Rows:
-Pre_avg, Post_avg, then one row per relative period r (sorted). SE / t /
-p / CI columns are added later by the inference layer (Phase 2).
+In the data frame we first see Pre_avg and Post_avg. Then we have one
+row per relative date r in order. At this point we have effect, ryear,
+watt, n_cells and n_units. We add the SE, t, p and CI columns when we do
+inference in Phase 2.

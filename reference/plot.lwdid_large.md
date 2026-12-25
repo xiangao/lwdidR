@@ -1,7 +1,8 @@
 # Event-study plot for a large-N lwdid object
 
-Plots WATT(r) against relative time r with simultaneous (sup-t)
-confidence bands. Requires the ggplot2 package.
+Suppose we want to look at all the dates together. With ggplot2 we can
+plot WATT(r) against relative time r and put simultaneous sup-t bands
+around the estimates.
 
 ## Usage
 
